@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh">
 <head>
     <meta charset="utf-8" />
     <title>CM施工中</title>
@@ -34,6 +34,11 @@
 />
 <script src="/js/lib/highlight.js"></script>
 
+
+<script src="https://s4.zstatic.net/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://s4.zstatic.net/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<link rel="stylesheet" href="https://s4.zstatic.net/ajax/libs/KaTeX/0.16.9/katex.min.css" />
+<script src="/js/lib/math.js"></script>
 
 
 <script src="/js/lib/preview.js"></script>
@@ -87,6 +92,11 @@
         <a href="/tags">
             <i class="fa-solid fa-tags fa-fw"></i>
             <span>&ensp;Tags</span>
+        </a>
+        
+        <a href="/friends">
+            <i class="fa-solid fa-user-group fa-fw"></i>
+            <span>&ensp;Friends</span>
         </a>
         
     </nav>
@@ -143,6 +153,15 @@
                     </div>
                 </a>
                 
+                <a href="/friends">
+                    <div class="item">
+                        <div style="min-width: 20px; max-width: 50px; width: 10%">
+                            <i class="fa-solid fa-user-group fa-fw"></i>
+                        </div>
+                        <div style="min-width: 100px; max-width: 150%; width: 20%">Friends</div>
+                    </div>
+                </a>
+                
             </div>
         </transition>
     </nav>
@@ -166,7 +185,7 @@
         <span class="info">
             <div class="wrap">
                 <h1>CM施工中</h1>
-                <h3></h3>
+                <h3>进来啥也别说，先一起喊 Ayayayayaya</h3>
                 <h5></h5>
             </div>
         </span>
@@ -186,11 +205,24 @@
     </a>
     <div class="category-and-date">
         
+        <span class="category">
+            <a href="/categories/test/">
+                <span class="icon">
+                    <i class="fa-solid fa-bookmark fa-fw"></i>
+                </span>
+                测试
+            </a>
+        </span>
+        
         <span class="date">
             <span class="icon">
                 <i class="fa-solid fa-calendar fa-fw"></i>
             </span>
             2026/7/26
+        </span>
+        
+        <span class="special">
+            <i class="fa-solid fa-lock fa-fw"></i>
         </span>
         
         
@@ -217,7 +249,21 @@
     </div>
     <div class="post-tags">
         
+        <span class="icon">
+            <i class="fa-solid fa-tags fa-fw"></i>
+        </span>
         
+        
+        
+        <span class="tag">
+            
+            <a href="/tags/test2/" style="color: #00a596">test2</a>
+        </span>
+        
+        <span class="tag">
+            
+            <a href="/tags/test3/" style="color: #00bcd4">test3</a>
+        </span>
         
     </div>
     <a href="/2026/07/26/hello-world/" class="go-post">阅读全文</a>
@@ -243,15 +289,59 @@
         </div>
         <div class="name">ChihMo</div>
         <div class="description">
-            <p>Description<br>…</p>
+            <p>三百六十万年的风雨兼程，<br>我们终于走到了这一步：<br>星辰的产物在思索繁星</p>
 
+        </div>
+        
+        <div class="icon-links">
+            
+            <span class="icon-link">
+                <a target="_blank" rel="noopener" href="https://github.com/ChihMo002344">
+                    <i
+                        class="fa-brands fa-github fa-fw"
+                    ></i>
+                </a>
+            </span>
+            
+            <span class="icon-link">
+                <a target="_blank" rel="noopener" href="https://space.bilibili.com/401964804?spm_id_from=333.1007.0.0">
+                    <i
+                        class="fa-brands fa-bilibili fa-fw"
+                    ></i>
+                </a>
+            </span>
+            
+            <span class="icon-link">
+                <a target="_blank" rel="noopener" href="https://www.cc98.org/user/id/788339">
+                    <i
+                        class="fa-solid fa-c fa-fw"
+                    ></i>
+                </a>
+            </span>
+            
+            <span class="icon-link">
+                <a href="mailto:cxy061113@outlook.com">
+                    <i
+                        class="fa-solid fa-envelope fa-fw"
+                    ></i>
+                </a>
+            </span>
+            
         </div>
         
         
         <div class="friend-links">
             
             <div class="friend-link">
-                <a target="_blank" rel="noopener" href="https://argvchs.github.io">Argvchs</a>
+                <a target="_blank" rel="noopener" href="https://cindyyy2007.github.io">CindyYY</a>
+            </div>
+            
+            <div class="friend-link">
+                <a target="_blank" rel="noopener" href="https://thbwiki.cc">THBWiki</a>
+            </div>
+            
+            <div class="friend-link">
+                <a target="_blank" rel="noopener" href="https://www.airportal.cn">Airportal</a>
             </div>
             
         </div>

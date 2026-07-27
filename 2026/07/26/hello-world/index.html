@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh">
 <head>
     <meta charset="utf-8" />
     <title>Hello World | CM施工中</title>
@@ -35,9 +35,17 @@
 <script src="/js/lib/highlight.js"></script>
 
 
+<script src="https://s4.zstatic.net/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://s4.zstatic.net/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<link rel="stylesheet" href="https://s4.zstatic.net/ajax/libs/KaTeX/0.16.9/katex.min.css" />
+<script src="/js/lib/math.js"></script>
+
 
 <script src="/js/lib/preview.js"></script>
 
+
+<script src="https://s4.zstatic.net/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"></script>
+<script src="/js/lib/crypto.js"></script>
 
 
 
@@ -89,6 +97,11 @@
         <a href="/tags">
             <i class="fa-solid fa-tags fa-fw"></i>
             <span>&ensp;Tags</span>
+        </a>
+        
+        <a href="/friends">
+            <i class="fa-solid fa-user-group fa-fw"></i>
+            <span>&ensp;Friends</span>
         </a>
         
     </nav>
@@ -145,6 +158,15 @@
                     </div>
                 </a>
                 
+                <a href="/friends">
+                    <div class="item">
+                        <div style="min-width: 20px; max-width: 50px; width: 10%">
+                            <i class="fa-solid fa-user-group fa-fw"></i>
+                        </div>
+                        <div style="min-width: 100px; max-width: 150%; width: 20%">Friends</div>
+                    </div>
+                </a>
+                
             </div>
         </transition>
     </nav>
@@ -166,28 +188,61 @@
             2026/7/26
         </span>
         
+        <span class="category">
+            <a href="/categories/test/">
+                <span class="icon">
+                    <i class="fa-solid fa-bookmark fa-fw"></i>
+                </span>
+                测试
+            </a>
+        </span>
+        
+        
+        <span class="tags">
+            <span class="icon">
+                <i class="fa-solid fa-tags fa-fw"></i>
+            </span>
+            
+            
+            <span class="tag">
+                
+                <a href="/tags/test2/" style="color: #00a596">
+                    test2
+                </a>
+            </span>
+            
+            <span class="tag">
+                
+                <a href="/tags/test3/" style="color: #00bcd4">
+                    test3
+                </a>
+            </span>
+            
+        </span>
         
     </div>
     
-    <div class="content" v-pre>
-        <p>Welcome to <a target="_blank" rel="noopener" href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a target="_blank" rel="noopener" href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a target="_blank" rel="noopener" href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a target="_blank" rel="noopener" href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
-<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><pre><code class="bash">$ hexo new &quot;My New Post&quot;
-</code></pre>
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/writing.html">Writing</a></p>
-<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><pre><code class="bash">$ hexo server
-</code></pre>
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/server.html">Server</a></p>
-<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><pre><code class="bash">$ hexo generate
-</code></pre>
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/generating.html">Generating</a></p>
-<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><pre><code class="bash">$ hexo deploy
-</code></pre>
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
-
+    
+    <input
+        id="crypto"
+        :class="['input', cryptoStatus]"
+        :disabled="cryptoStatus === 'success'"
+        ref="crypto"
+        placeholder="文章被加密，请输入密码"
+        data-encrypted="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"
+        data-shasum="55b666a3bcdaae165da4e0f3fc7a79d08ad8f080448f5c1d01a4260ec214466a"
+        v-model="crypto"
+    />
+    <transition name="fade">
+        <div class="content" ref="content" v-show="cryptoStatus === 'success'"></div>
+    </transition>
+    
+    
+    
+    
+    <div id="comment">
+        <div id="giscus-container" class="giscus"></div>
     </div>
-    
-    
-    
     
     
     
@@ -224,6 +279,23 @@
     <script src="/js/main.js"></script>
     
     
+<script
+    src="https://giscus.app/client.js"
+    data-repo="ChihMo002344/ChihMo002344.github.io"
+    data-repo-id="R_kgDOTjvy-Q"
+    data-category="Announcements"
+    data-category-id="DIC_kwDOTjvy-c4DCCf4"
+    data-mapping="pathname"
+    data-strict="0"
+    data-reactions-enabled="1"
+    data-emit-metadata="0"
+    data-input-position="top"
+    data-theme="light_tritanopia"
+    data-lang="zh-CN"
+    crossorigin
+    async
+></script>
+
 
 
 
