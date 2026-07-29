@@ -3,7 +3,7 @@
 <html lang="zh">
 <head>
     <meta charset="utf-8" />
-    <title> | CM施工中</title>
+    <title>RM26全国赛游记 | CM施工中</title>
     <meta name="author" content="ChihMo" />
     <meta name="description" content="" />
     <meta name="keywords" content="" />
@@ -43,6 +43,9 @@
 
 <script src="/js/lib/preview.js"></script>
 
+
+<script src="https://s4.zstatic.net/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"></script>
+<script src="/js/lib/crypto.js"></script>
 
 
 
@@ -175,7 +178,7 @@
         <div id="main" :class="loading ? 'into-enter-from': 'into-enter-active'">
             <div class="article">
     <div>
-        <h1></h1>
+        <h1>RM26全国赛游记</h1>
     </div>
     <div class="info">
         <span class="date">
@@ -185,23 +188,47 @@
             2026/7/30
         </span>
         
+        <span class="category">
+            <a href="/categories/travel/">
+                <span class="icon">
+                    <i class="fa-solid fa-bookmark fa-fw"></i>
+                </span>
+                游记
+            </a>
+        </span>
+        
+        
+        <span class="tags">
+            <span class="icon">
+                <i class="fa-solid fa-tags fa-fw"></i>
+            </span>
+            
+            
+            <span class="tag">
+                
+                <a href="/tags/rm/" style="color: #03a9f4">
+                    RM
+                </a>
+            </span>
+            
+        </span>
         
     </div>
     
-    <div class="content" v-pre>
-        <h1 id="RM26全国赛游记"><a href="#RM26全国赛游记" class="headerlink" title="RM26全国赛游记"></a>RM26全国赛游记</h1><p>本来这些都应该写CM日记上的...但由于故事发生在CM的博客尚小而日记好久没更的时候，那么就以这样的形式写博客里吧。</p>
-<p>（不过在博客上写游记的传统也是古来有之了）</p>
-<h1 id="7-30"><a href="#7-30" class="headerlink" title="7.30"></a>7.30</h1><p>现在是7.30凌晨。由于台风影响，CM的空行李箱前天就跟着货车先行一步，所以昨晚她才开始收拾行李（也因此被众人评价为不是人）</p>
-<p>收拾完后和CindyYY会合，带着fumofumo采购了早餐回到基地</p>
-<p><img src="/.%5C26RM%E5%9B%BD%E8%B5%9B%E6%B8%B8%E8%AE%B0%5CSanaeAya.jpg"></p>
-<p>本来打算收拾好二楼物资就去睡大觉，结果偶遇视觉组两人激烈的MC大战，记起自己也有HMCL启动器的CM遂加入。三人开着op混战至一点，effect, summon, kill, kick后终于启用了命令方块，最终CM的某个循环命令方块结束了游戏（</p>
-<p>（并非）</p>
-<p><img src="/.%5C26RM%E5%9B%BD%E8%B5%9B%E6%B8%B8%E8%AE%B0/CindyYYCom.jpg"></p>
-<p><del>猫猫在看什么喵</del></p>
-<p>哎玩MC玩得忘记打卡多邻国了（</p>
-<p>不玩了，现在去收拾东西，早上六点就要出发（</p>
-
-    </div>
+    
+    <input
+        id="crypto"
+        :class="['input', cryptoStatus]"
+        :disabled="cryptoStatus === 'success'"
+        ref="crypto"
+        placeholder="文章被加密，请输入密码"
+        data-encrypted="U2FsdGVkX1+aBmAWF1zcbASee2O0F+MNU/TqUGzT07c6WB5PsdkVmlDyJNxmmByjTvs9xbFKkxH0SOSv6HutFczvwLRfVH04kw+SM9J2DK7S5JwfnKblkOUdbDLNEtjuL7M+qZsbMDTH5Ee8xG6CdOY3Ey7//yAfqH8ihvMhl+i/wkST1BtbZ/G8729lZIWyc1BC68ZFIH+U2WJAnx0FM0lQkBhSHSSnyOEQY1l0CqYUAiYS1EB0tdEQqduca5pYyaNYPh0mtP/QyxWh8sPGzUeKiah1Lyb55tYxI2S5VllkfwP757DtCtc5/0XcNlZ69EaXDTrwtLtTqP4KRjge9gb87hJEvzxYAiJ9mxFxCnlIOFFd+rCLHXrl5sxDszkGyJA/kTDxUheM1esDAiQ0IqZwnFpQ5Lb8j8747MlVn1QJ7GIjXeIjeBN6vDxcoz+FrkoS0TmA6BpeiLkY6C84210KRYiHRFiocRlsCP1p1yBkldEhBTpZF/wvBPe/iLSEoml8HEAh02NtxR4X0XezhOSQaxz/xuu/3gdNaukkIG46JXY5qZ+xPC+woKmvJPvJfpW1TABRctKx2ShzoUvBQvVzpS+3R4RAMPuWJcWNNeaG8aPhyKyP1wU5ojfzznO6O/yVpTSi1VROgR0dgthJuyUKbDy6NvHM27d0WmU4RhenfA/4SBwMJV4Xy2uUZgAb7GybPZ4UfAe2mt/nuyKTb5t0VtCOHEomfwCuUqd5zJCSGFagzHNZuAORhexaXfUV3XCEuJ3pTKGmLP2it3rLYDGr7oKl9cGs7I1TwrViSNupGQjfhLBP+VXUVg+3nDRT74Rct9fZPD9Zk0QK2kPXMFHMpCOmEMh/irQGZKRJ/1Cn7cqtRtw7sUNC/O6gp2UlZeRxnwmbR+3T1jJxw4NZ6L14Oj08fxR1mHjH/A+witCnphbPVNTRvzH4QHtqFZTMZnbzejg892ts1KeDO6DDLH2nCfV2qUADmj2ZOzszqDh7cqObpC+SmDvushEMZ4G7qS0fO6/cKH1gOMo3LPGagfIV77/lNK5hkcrcQaBE+7bu54AMeJ6y3Xucr8WPcxbIo3ONnIcBVyfz1MeQomqlDFRGJocSj0IR/+M3wVe8t4oa5MwTcKs5RwNn2oYa0yod/7UjQ9dKuR2rIDYN1csE9uSVXHuHWdPBqO+bPodoUJP3BsFv5QeRGQVBdteSqBMpDCNvvUQTgyBgYhBCb7uVtMqj1T9CPeyh78kLE4jvjLu9ytB2JRSHN1PVmq2liQE7sptPRI0nwClS+YRxwOvd30ZH981A1l4t6aYdqWE7ktKp3NjjLIF43KkmcBXf/9I/fMha4YCfif5A+HOAJI4qHNiVNvTi8jdaJr48PO25+/PW8g9+DB9F3VfjpLe3XWkiQZsl5NuKqYjMNJNx1tADmH+7qFqMgqosrXY/jG2PG651U2cW+g3ArAwJ8OQKyt1CaRNg9WDHfI8oWGUTR6hOj5kUMcv52mdmJPa5LeBEn8ZIJyL1JVqMh+DoA8ZhMWKlZAfS9p4NUbNw8tjxDJPV1VC/LAj6bBCNJsIBpOxujIiypwDJoSlFOH3Vf47ywbvImtDpq7034MHQu4dRFSB7XEYrpqRKeS1EcxNhzjYpTS9TNEZDSaqRimRVP2SO/YacLgYFn4Ci9B89nf2YeQD6yCPjkJ+fXIcJoL+vy+sC5FunbpYg/FnIPTOoUUybSEfCFYcZrAROOw+FuNdikurZ42Eb1fxWkVwFhUWqzWq5OT+Bz/IoiQuYnGeP7o/SaJx0YxTwPWOTcxRJu1TBjHbmPXE9D1OTT+X2hb3eKZmKLCo="
+        data-shasum="a24cef8ba06bbdec238b7ad3ce0839dd46fd405a81b731cd81e097cb6b32f3b1"
+        v-model="crypto"
+    />
+    <transition name="fade">
+        <div class="content" ref="content" v-show="cryptoStatus === 'success'"></div>
+    </transition>
     
     
     
