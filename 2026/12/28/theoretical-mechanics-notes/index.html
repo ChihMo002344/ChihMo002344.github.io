@@ -3,7 +3,7 @@
 <html lang="zh">
 <head>
     <meta charset="utf-8" />
-    <title>RM26全国赛游记 | CM施工中</title>
+    <title>理论力学（甲）整理 | CM施工中</title>
     <meta name="author" content="ChihMo" />
     <meta name="description" content="" />
     <meta name="keywords" content="" />
@@ -43,9 +43,6 @@
 
 <script src="/js/lib/preview.js"></script>
 
-
-<script src="https://s4.zstatic.net/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"></script>
-<script src="/js/lib/crypto.js"></script>
 
 
 
@@ -178,57 +175,46 @@
         <div id="main" :class="loading ? 'into-enter-from': 'into-enter-active'">
             <div class="article">
     <div>
-        <h1>RM26全国赛游记</h1>
+        <h1>理论力学（甲）整理</h1>
     </div>
     <div class="info">
         <span class="date">
             <span class="icon">
                 <i class="fa-solid fa-calendar fa-fw"></i>
             </span>
-            2026/7/30
+            2026/12/29
         </span>
         
         <span class="category">
-            <a href="/categories/travel/">
+            <a href="/categories/theoretical-mechanics/">
                 <span class="icon">
                     <i class="fa-solid fa-bookmark fa-fw"></i>
                 </span>
-                游记
+                理论力学（甲）
             </a>
         </span>
         
         
-        <span class="tags">
-            <span class="icon">
-                <i class="fa-solid fa-tags fa-fw"></i>
-            </span>
-            
-            
-            <span class="tag">
-                
-                <a href="/tags/rm/" style="color: #03a9f4">
-                    RM
-                </a>
-            </span>
-            
-        </span>
-        
     </div>
     
-    
-    <input
-        id="crypto"
-        :class="['input', cryptoStatus]"
-        :disabled="cryptoStatus === 'success'"
-        ref="crypto"
-        placeholder="文章被加密，请输入密码"
-        data-encrypted="U2FsdGVkX1/n1wT//0RTk11XEn7N5DR3tibeILQaVSwdX58KAzYb8So8sioqlmya3/eahMPZCcQQQaKjT5QeBvbnXbYWFq0QqjO8TugjaoElX5UVQj3nrdY7KdNaH2iq9PRYijo896RQW7JqKO4LoLNR6ft5Tfi92iNzJceuXthuJhoWgyrmsSSb8MKGznba64PxCp+wfmSNRbtJ4TevXMmNJ3Vs/pNiC0lZNSWeCMccYIt01SdT0BmUm+ZP62PbGOzdC4c5fq87RdOVoqHBn2TTFEFfziLXW1AJmBL3ESvdMJCVLf0IV1rIwH0AFOP3HzjssUtGBg11UzhdtCBMUuI+o0IzOjs58b9mfJs5xVfF5424uhJXEkBFJvckOdD0pS6zZvotGjWAxjZ5Rd1gVGICx1JpcHfB/8rvhcReVPKm6Tudavz1Usl7AZoAuiUOap+RoVlZeuDERqU03y7UWGk4/Pk3TiLIPGPObe9sC3DNR5zHH6atECCAC0DWHwMd13p/ms/mSCdoZSs9szts8jMvjUTFUN+oysvLEN4GieAZB02yRZBwXjejU5X9d5AVx4/JF4Cxwq9pwbiGNaEyQQkBivpayX46jojXfd4vsG6mbXEtsbaEZTRRXu6nlsm83Cg1OFXozUlD0GSQdpDOmd/la2rXnLpJTrI27Jgx0kezFxfFVbjmbI+3NTFGi/AoUa6Ks7Yw46dVIyd4xnIX1ta4sScqvCk73NBn2aWbHkPVsutgUXjbUnixkQtqy2QuX899HBS7nEaI79eYivW1Rxzg9eYwI4Qu3z1Y+KlLmid/rz07A7UiPwAHi1UZp+/MetJwh3oShF4otYMidgJtr6amscPzYBSN0zi0CBWzsCHeZBnTF6i0YdYPh6qThVWdsjQxoRQTqU+UGiFo8fPMx0aqg5CcOUa+zc0wFuuL635WA3NbMz95I0t08bpxZ77brhraHJffWqhxNvRgZZZ7Ic16Aey/ar2iCMMYZZGnZD9KRMFBjISc4jLcCUpbKqlWUoJrPt/p7xlyAo/CpoDCj7IcHrbEdaZjoSUokfK1/0YmYVhpHYqPsnxK4DdKRSQsRGENpf6+SzTw674vAv6dXIGd9Om6bEwdulYbed1LKrG+sQ0SYADuqpmZOP90wRahdPIwqjz28WeTtwQ9JeY4cyPJzCpo50JBBbTwVvei6NsFRK/4rRVxAC7HzBvIYLFEafqJ9ckpdmjidETdB2bHYUptXcESuy7uQtmOLGXiibAdS4kdslrL3tvMvY3+wQujKQhQp8m5kMB9KdYkFmKoze4PS2lVB7GRVql0E4wExbRgMheqI9fRV/kUnfoRku/8t8PkP6RgsQmNqRe5Xz0nkpDqFajcY+xW6PEVdSEkgjEzGRJbsowVEQW2iUHYTIIN4TAQi12ZC6l4aVyuI1XgWczC4Qs2N7O1VfRxJfQOum007pNZhlIXt9EVtbPclawR2aMVHCfYpKSk4NGmxBcpNzxsZTPES68Ex9c1OtFsZmGRmhniy8WTK8ewSVxHrgpoaSUhxoES3Fg5ZPhDiWA6NR3EYGm161FTDFNwBNiPYl3sbMa17ROOZFztlCsAMyC0UMbvmUNx7h1C4EH+/4EqgkL0RndB9XabAeHLouem5eiUfnjVImjMIJwvZM+MgQJTccikxX69yh2+o+ZrEpJ8+BomvttkxYreFGVRame2URieNVQIn2x4fRuDYRVh/CNz8bKgLwVRjnxrSo6R4EvoMA=="
-        data-shasum="0aa388b0f60e17595b5d835058cbd352c4f538014635f3c3f83a15d0db802e38"
-        v-model="crypto"
-    />
-    <transition name="fade">
-        <div class="content" ref="content" v-show="cryptoStatus === 'success'"></div>
-    </transition>
+    <div class="content" v-pre>
+        <p>理论力学（甲）课程复习整理，共 45 页，支持在线预览与下载 PDF。</p>
+<div class="pdf-resource">
+    <div class="pdf-toolbar">
+        <a class="pdf-button" href="/pdf/theoretical-mechanics-notes.pdf" target="_blank" rel="noopener">在新窗口打开</a>
+        <a class="pdf-button pdf-button-primary" href="/pdf/theoretical-mechanics-notes.pdf" download="理论力学（甲）整理.pdf">下载 PDF</a>
+        <span class="pdf-meta">45 页 · 6.61 MB</span>
+    </div>
+    <iframe
+        class="pdf-frame"
+        data-src="/pdf/theoretical-mechanics-notes.pdf#toolbar=1&amp;navpanes=0&amp;view=FitH"
+        title="理论力学（甲）整理 PDF 在线预览"
+        loading="lazy"
+    ></iframe>
+    <p class="pdf-fallback">如果浏览器不支持内嵌预览，可以使用上方的“在新窗口打开”或“下载 PDF”按钮。</p>
+</div>
+
+    </div>
     
     
     

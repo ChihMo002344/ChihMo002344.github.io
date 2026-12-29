@@ -13,6 +13,11 @@ const app = Vue.createApp({
     created() {
         window.addEventListener("load", () => {
             this.loading = false;
+            // 大型 PDF 等资源不阻塞页面 LOADING 状态，页面加载完成后再填入 iframe。
+            document.querySelectorAll("iframe[data-src]").forEach((frame) => {
+                frame.src = frame.dataset.src;
+                frame.removeAttribute("data-src");
+            });
         });
     },
     mounted() {
