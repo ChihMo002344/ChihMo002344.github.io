@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Generated site
+public/
+.deploy_git/
+db.json
+
+# Local tooling
+.npm-cache/
+_work/
+*.log
+.DS_Store
+Thumbs.db

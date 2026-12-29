@@ -1,0 +1,53 @@
+# Hexo 站点配置
+title: CM施工中
+subtitle: "进来啥也别说，先一起喊 Ayayayayaya"
+description: ""
+keywords: ""
+author: ChihMo
+language: zh
+timezone: Asia/Shanghai
+
+url: https://chihmo002344.github.io
+root: /
+permalink: :year/:month/:day/:title/
+
+theme: particlex
+
+# ParticleX 自带前端代码高亮，关闭 Hexo 内置高亮
+syntax_highlighter:
+
+# 外部链接自动加 target="_blank" rel="noopener"
+external_link:
+  enable: true
+  field: site
+  exclude: []
+
+# 与旧站渲染结果保持一致
+marked:
+  smartypants: false
+  langPrefix: ""
+
+index_generator:
+  per_page: 10
+
+archive_generator:
+  enabled: true
+  per_page: 0
+  yearly: false
+  monthly: false
+  daily: false
+
+category_generator:
+  per_page: 10
+
+tag_generator:
+  per_page: 10
+
+# 显示名 -> URL slug；保留旧站已有链接
+category_map:
+  测试: test
+  游记: travel
+  理论力学（甲）: theoretical-mechanics
+
+tag_map:
+  RM: rm

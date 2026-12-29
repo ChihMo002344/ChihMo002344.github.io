@@ -1,0 +1,155 @@
+# ParticleX 主题配置
+# 主题默认配置见 themes/particlex/_config.yml
+
+avatar: /images/avatar.jpg
+
+background:
+    - /images/hbg11.jpg
+
+loading: /images/neuro.gif
+
+colors:
+    - "#ffa2c4"
+    - "#00bcd4"
+    - "#03a9f4"
+    - "#00a596"
+    - "#ff7d73"
+
+menu:
+    Home:
+        name: house
+        theme: solid
+        link: /
+    About:
+        name: id-card
+        theme: solid
+        link: /about
+    Archives:
+        name: box-archive
+        theme: solid
+        link: /archives
+    Categories:
+        name: bookmark
+        theme: solid
+        link: /categories
+    Tags:
+        name: tags
+        theme: solid
+        link: /tags
+    Friends:
+        name: user-group
+        theme: solid
+        link: /friends
+
+card:
+    enable: true
+    description: |
+        三百六十万年的风雨兼程，
+        我们终于走到了这一步：
+        星辰的产物在思索繁星
+    iconLinks:
+        GitHub:
+            name: github
+            theme: brands
+            link: https://github.com/ChihMo002344
+        Bilibili:
+            name: bilibili
+            theme: brands
+            link: https://space.bilibili.com/401964804?spm_id_from=333.1007.0.0
+        CC98:
+            name: c
+            theme: solid
+            link: https://www.cc98.org/user/id/788339
+        Email:
+            name: envelope
+            theme: solid
+            link: mailto:cxy061113@outlook.com
+    friendLinks:
+        CindyYY: https://cindyyy2007.github.io
+        THBWiki: https://thbwiki.cc
+        Airportal: https://www.airportal.cn
+
+footer:
+    since: 2022
+    ICP:
+        enable: false
+        code:
+        link:
+
+polyfill:
+    enable: true
+    features:
+        - default
+
+highlight:
+    enable: true
+    style: github
+
+math:
+    enable: true
+
+preview:
+    enable: true
+
+# 保留旧站加密文章的密文；新文章仍可在 Front-Matter 中用 secret 加密
+crypto:
+    enable: true
+
+search:
+    enable: true
+
+giscus:
+    enable: true
+    src: https://giscus.app/client.js
+    repo: ChihMo002344/ChihMo002344.github.io
+    repoID: R_kgDOTjvy-Q
+    category: Announcements
+    categoryID: DIC_kwDOTjvy-c4DCCf4
+    mapping: pathname
+    strict: 0
+    reactionsEnabled: 1
+    emitMetadata: 0
+    inputPosition: top
+    theme: light_tritanopia
+    lang: zh-CN
+
+gitalk:
+    enable: false
+    clientID:
+    clientSecret:
+    repo:
+    owner:
+    admin:
+    language:
+    proxy:
+
+waline:
+    enable: false
+    serverURL:
+    locale:
+    commentCount: true
+    pageview: false
+    emoji:
+        - https://unpkg.com/@waline/emojis@1.2.0/weibo
+        - https://unpkg.com/@waline/emojis@1.2.0/alus
+        - https://unpkg.com/@waline/emojis@1.2.0/bilibili
+        - https://unpkg.com/@waline/emojis@1.2.0/qq
+        - https://unpkg.com/@waline/emojis@1.2.0/tieba
+        - https://unpkg.com/@waline/emojis@1.2.0/tw-emoji
+    meta:
+        - nick
+        - mail
+        - link
+    requiredMeta:
+        - nick
+    lang:
+    wordLimit: 0
+    login: enable
+    pageSize: 10
+
+twikoo:
+    enable: false
+    envID:
+    region:
+    path: location.pathname
+    lang:
