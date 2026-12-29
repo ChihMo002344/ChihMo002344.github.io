@@ -8,8 +8,6 @@ description: |
 comments: true
 ---
 
-理论力学（甲）课程复习整理，共 45 页，支持在线预览与下载 PDF。
-
 <div class="pdf-resource">
     <div class="pdf-toolbar">
         <a class="pdf-button" href="/pdf/theoretical-mechanics-notes.pdf" target="_blank" rel="noopener">在新窗口打开</a>
